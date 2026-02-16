@@ -1,0 +1,12 @@
+h1{
+    color: aqua;
+    font-family: 'Times New Roman', Times, serif;
+}
+a{
+    text-decoration: none;
+    padding: 15px;
+    color: blueviolet;
+}
+a:hover{
+    background-color: aqua;
+}
